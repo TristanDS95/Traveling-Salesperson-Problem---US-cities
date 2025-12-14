@@ -1,0 +1,27 @@
+README
+
+
+How to install dependencies (in terminal):
+pip install pandas numpy matplotlib mpu
+
+
+(other libraries are standard Python libraries; math, random, itertools)
+
+
+
+Using Program:
+
+To run the program, enter the number of stops for the tour (int). Can control for randomness by entering a seed as the second input. It will default to None if no seed is entered (or invalid).  Also, make sure us "cities.csv" (cities source file) is in same folder as program
+
+
+
+List of libraries and uses:
+
+Pandas - for dataframes; very important for reading, using, and manipulating data from the source file (uscities.csv). 
+numpy - quick numeric operations, also used to create and store the distance matrix through an ndarray
+math - used to give basic mathematical functions and constants; specifically for the haversine formula
+random - first used to select a subset of random cities, also used later in the tour optimization in the local search function (2-opt)
+mpu - used in the haversine calculation function - for geographic distanes of longitudes/latitudes 
+matplotlib.pyplot - used for plotting the optimized tour; plot city marker long/lat and route
+itertools - used in the brute-force part of the algo; not entirely necessary once the local search function was implemented
+
